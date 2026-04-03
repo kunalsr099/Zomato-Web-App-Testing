@@ -1,0 +1,5 @@
+{
+    "baseUrl": "https://www.zomato.com",
+    "browser": "chrome",
+    "timeout": 30000
+}

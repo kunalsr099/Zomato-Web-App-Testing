@@ -1,0 +1,14 @@
+{
+    "name": "zomato-web-app-testing",
+    "version": "1.0.0",
+    "description": "Automated tests for Zomato Web App",
+    "main": "index.js",
+    "scripts": {
+        "test": "mocha tests/**/*.spec.js"
+    },
+    "dependencies": {
+        "chai": "^4.3.4",
+        "mocha": "^8.4.0",
+        "selenium-webdriver": "^4.0.0"
+    }
+}
